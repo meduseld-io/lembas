@@ -188,11 +188,11 @@
 }
 .list-rename-form input {
   width: 100%;
-  padding: 6px 10px;
+  padding: 5px 10px;
   border: 2px solid var(--green-600);
   border-radius: var(--radius-sm);
   font-family: inherit;
-  font-size: 0.88rem;
+  font-size: 1rem; /* 16px minimum stops iOS zooming in on focus */
   color: var(--text);
   background: var(--bg-card);
   outline: none;
@@ -225,11 +225,11 @@
 }
 .list-add-form input {
   flex: 1;
-  padding: 7px 10px;
+  padding: 6px 10px;
   border: 2px solid var(--border);
   border-radius: var(--radius-sm);
   font-family: inherit;
-  font-size: 0.88rem;
+  font-size: 1rem; /* 16px minimum stops iOS zooming in on focus */
   color: var(--text);
   background: var(--bg-card);
   outline: none;

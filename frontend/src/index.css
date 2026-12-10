@@ -35,6 +35,9 @@
 
 html {
   overflow-x: hidden;
+  touch-action: manipulation; /* no double-tap zoom */
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
   background: #1a1f1c;
   color-scheme: dark;
 }
